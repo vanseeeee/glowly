@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="pink" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#ff94b1"/><stop offset="1" stop-color="#ce3465"/>
+    </linearGradient>
+    <linearGradient id="petal" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#ffdce7"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="246" height="246" rx="63" fill="url(#pink)"/>
+  <g transform="rotate(-12 126 133)" fill="url(#petal)">
+    <ellipse cx="126" cy="90" rx="38" ry="51"/>
+    <ellipse cx="126" cy="90" rx="38" ry="51" transform="rotate(72 126 133)"/>
+    <ellipse cx="126" cy="90" rx="38" ry="51" transform="rotate(144 126 133)"/>
+    <ellipse cx="126" cy="90" rx="38" ry="51" transform="rotate(216 126 133)"/>
+    <ellipse cx="126" cy="90" rx="38" ry="51" transform="rotate(288 126 133)"/>
+    <circle cx="126" cy="133" r="26" fill="#ffca63"/>
+    <circle cx="119" cy="125" r="7" fill="#fff3bc"/>
+  </g>
+  <path d="M193 25Q196 47 214 48Q196 51 193 71Q190 51 172 48Q190 45 193 25" fill="#fff9cd"/>
+</svg>

@@ -1,0 +1,17 @@
+node_modules/
+.env
+dist/
+data/*
+!data/tunnel/
+data/tunnel/*
+!data/tunnel/package.json
+!data/tunnel/package-lock.json
+screens/
+*.log
+desktop/bin/
+desktop/obj/
+telegram/bin/
+telegram/obj/
+windows/
+*.zip
+

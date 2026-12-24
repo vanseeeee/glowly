@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: care
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-care}
+      POSTGRES_DB: care
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - care_data:/var/lib/postgresql/data
+volumes:
+  care_data:
+
